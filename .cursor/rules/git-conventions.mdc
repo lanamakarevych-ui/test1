@@ -1,0 +1,37 @@
+---
+description: Branch naming and commit message conventions
+alwaysApply: true
+---
+
+# Git conventions
+
+Follow these standards when creating branches or commits.
+
+## Branch naming
+
+Format: `[type]/[optional-task-prefix]-[short-description]`
+
+- **type**: `feature` | `bugfix` | `chore` | `docs`
+- Use kebab-case for the description
+- Include a task prefix when one exists (for example `gh1`)
+
+Examples:
+
+- `feature/gh1-update-readme`
+- `docs/update-readme`
+- `bugfix/login-timeout`
+
+## Commit messages
+
+Format: `[optional-task-prefix] [type]: short description`
+
+- **type**: `feature` | `bugfix` | `chore`
+- Include a task prefix in brackets when one exists (for example `[gh3]`)
+- Describe why the change exists; keep it to 1–2 sentences
+
+Examples:
+
+- `[gh3] feature: Updated readme file`
+- `chore: Add git branch and commit conventions`
+
+When the user asks to create a branch or commit, use this format. Do not invent a task prefix if none was given.
